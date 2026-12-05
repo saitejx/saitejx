@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 I’m a B.Tech ECE student who is learning programming and web development by building projects and exploring new technologies. I enjoy coding, solving problems,<br>
 
 
